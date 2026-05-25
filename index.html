@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phy Test App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="quiz-card">
+        <p class="eyebrow">Physics practice</p>
+        <h1>Phy Test App</h1>
+        <p class="intro">
+          Answer a few quick physics questions and see your score instantly.
+        </p>
+
+        <div class="quiz-meta">
+          <span id="progress">Question 1 of 5</span>
+          <span id="score">Score: 0</span>
+        </div>
+
+        <article class="question-panel">
+          <h2 id="question-text"></h2>
+          <div id="answer-list" class="answer-list" role="list"></div>
+        </article>
+
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+
+        <div class="actions">
+          <button id="submit-button" type="button">Submit answer</button>
+          <button id="next-button" type="button" hidden>Next question</button>
+          <button id="restart-button" type="button" class="secondary" hidden>
+            Restart quiz
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
